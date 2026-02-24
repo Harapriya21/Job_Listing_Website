@@ -1,0 +1,31 @@
+body {
+  font-family: 'DM Sans', sans-serif;
+  background:#f5f0e8;
+}
+
+h1,h2,h3 {
+  font-family: 'Syne', sans-serif;
+}
+
+.job-card {
+  background:white;
+  border:1px solid #e5e0d8;
+  border-radius:14px;
+  padding:16px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  min-height:320px;
+  transition:all 0.3s ease;
+}
+
+.job-card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 15px 30px rgba(0,0,0,0.1);
+  border-color:#f97316;
+}
+
+.disabled-btn {
+  opacity:0.4;
+  cursor:not-allowed;
+}
